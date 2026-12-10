@@ -1,0 +1,23 @@
+{
+  "dataset_id": "bp2_four_run_rna",
+  "feature_set_version": "bp2run1_frozen_temporal_clusters_v1",
+  "model_feature_set_version": "bp2run1_frozen_temporal_clusters_c1_c4_v2",
+  "value_type": "log2_fold_change_vs_unit_D0",
+  "clusters": [1, 2, 3, 4, 5, 6],
+  "model_clusters": [1, 2, 3, 4],
+  "effect_threshold_abs_log2fc": 1.0,
+  "expected_membership_counts": {
+    "C1": 985,
+    "C2": 1179,
+    "C3": 1376,
+    "C4": 2802,
+    "C5": 476,
+    "C6": 831
+  },
+  "runs": [
+    {"run_id": "BP2RUN1", "expected_schema": "dge_with_statistics", "units": ["U02", "U03", "U04"], "days": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "known_missing": []},
+    {"run_id": "BP2RUN2", "expected_schema": "dge_with_statistics", "units": ["U02", "U03", "U04"], "days": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "known_missing": [{"unit_id": "U02", "nominal_day": 14, "reason": "No RNA sample: vendor-reported viability collapse below the RNA sampling threshold"}]},
+    {"run_id": "BP2RUN3", "expected_schema": "dge_with_statistics", "units": ["U02", "U03", "U04"], "days": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "known_missing": []},
+    {"run_id": "BP2RUN4", "expected_schema": "dge_core_only", "units": ["U02", "U03", "U04"], "days": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "known_missing": []}
+  ]
+}

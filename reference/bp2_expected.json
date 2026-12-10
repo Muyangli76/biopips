@@ -1,0 +1,20 @@
+{
+  "dataset_id": "bp2_four_run_rna",
+  "tested_python": "3.10.4",
+  "expected_rows": {
+    "sample_manifest": 168,
+    "present_samples": 167,
+    "parent_features": 167,
+    "aligned_multiomics": 167,
+    "model_ready": 167
+  },
+  "sha256": {
+    "config": "36edb1df2f74be8a507749432abc78c089d951b5cf50fb834505a49f753e53ff",
+    "frozen_membership": "c6e103e1d726664f5e8ef714d76815974a5f60e7a559830d780056a4e7199e13",
+    "combined/rna_features.csv": "4840a6f3948b622454632113160ae080e60e95d5cb39e3e34a5be4fca932bf3a",
+    "combined/aligned_multiomics.csv": "2ca469fc3ddbaa3cae8101373522a0973a7e852b22d55815d1248f3faae15f8c",
+    "combined/sample_manifest.csv": "8bd1cf067f5d91236234f3ac3a1840306ff9bfa5d8b18bbebfc8a13225a81716",
+    "model_ready_c1_c4/rna_features.csv": "93da9a350d579cf5081c1806ad2446d95082c66f78d4f6df8e6fd2d98683d241",
+    "model_ready_c1_c4/aligned_multiomics.csv": "32d2e2869154bc2fab10cf2aeb09d4f6c37a71d1fcb344c4414054d09ce80c83"
+  }
+}
